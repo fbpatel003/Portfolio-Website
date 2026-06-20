@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#e2a94c" stop-opacity="0.4"/>
+      <stop offset="1" stop-color="#e2a94c" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="15" fill="#12161b"/>
+  <rect width="64" height="64" rx="15" fill="url(#g)"/>
+  <rect x="0.75" y="0.75" width="62.5" height="62.5" rx="14.25" fill="none" stroke="#232932" stroke-width="1"/>
+  <text x="32" y="41" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="25" letter-spacing="0.5" fill="#e2a94c" text-anchor="middle">FB</text>
+</svg>
