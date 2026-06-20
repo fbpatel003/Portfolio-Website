@@ -18,14 +18,14 @@ const resumeData = {
 
   personal: {
     name: "Fenil Babariya",
-    headline: "Full Stack Developer — .NET Core · Node.js · Next.js · Azure · SQL",
+    headline: "Full Stack Engineer — .NET Core · · Azure · SQL · Node.js · Next.js",
     location: "Rajkot, Gujarat, India",
     email: "fenilbabariya.fb@gmail.com",
     phone: "+91 96247 29396",
     rate: "$15.00 / hr",
     available: true, // toggles the "Available for work" status dot
     summary:
-      "Full Stack Developer experienced in building scalable web applications, REST APIs, and enterprise-grade systems for small and medium-sized businesses. Specializing in backend engineering using C# and .NET, delivering distributed systems on Azure, and implementing observability with Grafana and Kusto. Strong domain expertise in Finance, AML, and US Healthcare systems.",
+      "Full Stack Engineer experienced in building scalable web applications, REST APIs, and enterprise-grade systems for small and medium-sized businesses. Specializing in backend engineering using C# and .NET, delivering distributed systems on Azure, and implementing observability with Grafana and Kusto. Strong domain expertise in Finance, AML, and US Healthcare systems.",
     photo: "assets/images/profile.jpg",
     profiles: [
       { label: "Email", value: "fenilbabariya.fb@gmail.com", url: "mailto:fenilbabariya.fb@gmail.com", icon: "mail" },
@@ -60,7 +60,7 @@ const resumeData = {
     {
       id: "tss",
       company: "TSS Consultancy Pvt. Ltd.",
-      position: "Associate Software Developer",
+      position: "Associate Software Engineer",
       period: "Jan 2023 — Dec 2024",
       current: false,
       website: "https://www.trackwizz.com/",
@@ -102,14 +102,66 @@ const resumeData = {
 
   projects: [
     {
+      id: "utilization-management",
+      name: "Utilization Management",
+      tagline: "Healthcare prior-authorization & care coordination platform",
+      type: "Professional — Evolent Health",
+      domain: "US Healthcare",
+      confidential: true,
+      // image: "assets/images/projects/utilization-management.jpg",
+      techStack: [".NET Core", "Azure", "MSSQL", "Docker", "RabbitMQ", "Redis", "Git", "Azure Devops"],
+      description:
+        "A utilization management platform used in the US healthcare system to streamline prior authorization, medical necessity review, and care coordination processes.",
+      highlights: [
+        "Contributed to improving workflow automation, data accuracy, and compliance with healthcare standards.",
+        "Enabled efficient decision-making for providers and payers.",
+        "Used distributed systems and message queuing via RabbitMQ.",
+        "Secured configurations using Azure App Config and Key Vault."
+      ]
+    },
+    {
+      id: "transaction-monitoring",
+      name: "Transaction Monitoring",
+      tagline: "Real-time AML detection across share-market transactions",
+      type: "Professional — TSS Consultancy",
+      domain: "Finance & AML",
+      confidential: true,
+      // image: "assets/images/projects/transaction-monitoring.jpg",
+      techStack: [".NET Core", "SQL Server", "Angular", "Azure Devops", "Git"],
+      description:
+        "Real-time transaction monitoring system to detect suspicious activities and potential money laundering across share market transactions.",
+      highlights: [
+        "Developed real-time monitoring to detect suspicious activity and potential money laundering.",
+        "Built optimized AML scenarios for large-scale share market transactions, reducing fraudulent activity by 15%.",
+        "Automated generation of alerts and reports, streamlining compliance reporting to the Financial Intelligence Unit (FIU)."
+      ]
+    },
+    {
+      id: "customer-screening",
+      name: "Customer Screening",
+      tagline: "Watchlist matching across millions of records",
+      type: "Professional — TSS Consultancy",
+      domain: "Finance & AML",
+      confidential: true,
+      // image: "assets/images/projects/customer-screening.jpg",
+      techStack: [".NET Core", "Angular", "NHibernate", "SQL Server", "Azure Devops", "Git"],
+      description:
+        "Customer screening solution that matches millions of blacklisted individuals and entities from a watchlist.",
+      highlights: [
+        "Designed and developed a screening solution matching millions of blacklisted individuals and entities.",
+        "Integrated features to match customer details like PAN, CIN, and passport information.",
+        "Implemented advanced matching algorithms, reducing false positives by 20%."
+      ]
+    },
+    {
       id: "dynamic-transactions",
       name: "Dynamic Transactions",
       tagline: "Full-stack financial management platform",
       type: "Personal / Freelance",
       domain: "Finance",
       confidential: false,
-      image: "assets/images/projects/dynamic-transactions.jpg",
-      techStack: [".NET 10", "ASP.NET Core Web API", "Next.js 16", "React Native", "Expo SDK 55", "PostgreSQL", "Entity Framework Core", "Firebase Cloud Messaging", "Docker", "EAS Build", "Render", "JWT", "Tailwind CSS v4", "DaisyUI v5", "Material Design 3"],
+      // image: "assets/images/projects/dynamic-transactions.jpg",
+      techStack: [".NET 10", "ASP.NET Core Web API", "Next.js 16", "React Native", "Expo SDK 55", "PostgreSQL", "EF Core", "Firebase Cloud Messaging", "Docker", "Render", "Tailwind CSS"],
       description:
         "A cross-platform financial transactions management system with a React Native mobile app, Next.js web app, and .NET 10 REST API — featuring double-entry ledger accounting, real-time push notifications, and a shared business logic layer across all platforms.",
       highlights: [
@@ -127,65 +179,13 @@ const resumeData = {
       ]
     },
     {
-      id: "utilization-management",
-      name: "Utilization Management",
-      tagline: "Healthcare prior-authorization & care coordination platform",
-      type: "Professional — Evolent Health",
-      domain: "US Healthcare",
-      confidential: true,
-      image: "assets/images/projects/utilization-management.jpg",
-      techStack: [".NET Core", "MSSQL", "Azure", "Docker", "RabbitMQ", "Azure App Config", "Azure Key Vault"],
-      description:
-        "A utilization management platform used in the US healthcare system to streamline prior authorization, medical necessity review, and care coordination processes.",
-      highlights: [
-        "Contributed to improving workflow automation, data accuracy, and compliance with healthcare standards.",
-        "Enabled efficient decision-making for providers and payers.",
-        "Used distributed systems and message queuing via RabbitMQ.",
-        "Secured configurations using Azure App Config and Key Vault."
-      ]
-    },
-    {
-      id: "transaction-monitoring",
-      name: "Transaction Monitoring",
-      tagline: "Real-time AML detection across share-market transactions",
-      type: "Professional — TSS Consultancy",
-      domain: "Finance & AML",
-      confidential: true,
-      image: "assets/images/projects/transaction-monitoring.jpg",
-      techStack: [".NET Core", "SQL Server", "Angular"],
-      description:
-        "Real-time transaction monitoring system to detect suspicious activities and potential money laundering across share market transactions.",
-      highlights: [
-        "Developed real-time monitoring to detect suspicious activity and potential money laundering.",
-        "Built optimized AML scenarios for large-scale share market transactions, reducing fraudulent activity by 15%.",
-        "Automated generation of alerts and reports, streamlining compliance reporting to the Financial Intelligence Unit (FIU)."
-      ]
-    },
-    {
-      id: "customer-screening",
-      name: "Customer Screening",
-      tagline: "Watchlist matching across millions of records",
-      type: "Professional — TSS Consultancy",
-      domain: "Finance & AML",
-      confidential: true,
-      image: "assets/images/projects/customer-screening.jpg",
-      techStack: [".NET Core", "Angular", "AngularJS", "NHibernate", "SQL Server"],
-      description:
-        "Customer screening solution that matches millions of blacklisted individuals and entities from a watchlist.",
-      highlights: [
-        "Designed and developed a screening solution matching millions of blacklisted individuals and entities.",
-        "Integrated features to match customer details like PAN, CIN, and passport information.",
-        "Implemented advanced matching algorithms, reducing false positives by 20%."
-      ]
-    },
-    {
       id: "dynamic-enterprise-web-app",
       name: "Dynamic Enterprise Web App",
       tagline: "Money-flow tracking for customers, agents & banks",
       type: "Freelance",
       domain: "Finance",
-      confidential: true,
-      image: "assets/images/projects/dynamic-enterprise-web-app.jpg",
+      confidential: false,
+      // image: "assets/images/projects/dynamic-enterprise-web-app.jpg",
       techStack: ["Next.js 14", "Node.js", "PostgreSQL"],
       description:
         "Web-based solution for a company to manage and track financial transactions involving customers, agents, and banks.",
@@ -202,15 +202,15 @@ const resumeData = {
   skills: [
     {
       group: "Backend",
-      items: ["C#", "JavaScript", "TypeScript", "ASP.NET Core", "ASP.NET MVC", "Node.js", "REST APIs", "OOP", "MVC", "Dependency Injection", "CQRS", "Unit of Work Pattern", "Entity Framework Core", "NHibernate", "RabbitMQ", "Azure Queue Storage"]
+      items: ["C#", "ASP.NET Core", "TypeScript", "ASP.NET MVC", "Node.js", "REST APIs", "OOPS", "MVC", "Dependency Injection", "CORS", "Unit of Work Pattern", "Entity Framework Core", "NHibernate", "RabbitMQ"]
     },
     {
       group: "Frontend",
-      items: ["HTML", "CSS", "JavaScript", "TypeScript", "Angular", "AngularJS", "React.js", "Next.js 14/16", "React Native (Expo)", "Bootstrap", "Tailwind CSS", "DaisyUI", "Material Design 3"]
+      items: ["HTML", "CSS", "JavaScript", "TypeScript", "React.js", "Next.js", "React Native (Expo)", "Bootstrap", "Tailwind CSS", "DaisyUI"]
     },
     {
       group: "Cloud & DevOps",
-      items: ["Azure App Services", "Azure Functions", "Azure Key Vault", "Azure App Configurations", "Azure Storage Accounts", "Azure Blob Storage", "Azure File Storage", "Application Insights", "Azure DevOps CI/CD", "GitHub Actions", "Docker", "Git", "EAS Build"]
+      items: ["Azure App Services", "Azure Functions", "Azure Key Vault", "Azure App Configurations", "Azure Storage Accounts", "Azure Blob Storage", "Azure File Storage", "Application Insights", "Azure DevOps CI/CD", "GitHub Actions", "Docker", "Git"]
     },
     {
       group: "Database",
@@ -261,17 +261,23 @@ const resumeData = {
       url: "https://www.linkedin.com/learning/certificates/a5f0a26e65184deecb7c2acb56b409b5f16189c7d61ace52e4c3725027400ca9"
     },
     {
-      name: "Microsoft Certified Professional",
-      provider: "Microsoft",
-      issued: "Pending verification",
-      url: null
+      name: "Dapr for Azure Developers with .NET — Part 2",
+      provider: "LinkedIn Learning",
+      issued: "March 2025",
+      url: "https://www.linkedin.com/learning/certificates/a5f0a26e65184deecb7c2acb56b409b5f16189c7d61ace52e4c3725027400ca9"
+    },
+    {
+      name: "Introduction to Prompt Engineering for Generative AI",
+      provider: "LinkedIn Learning",
+      issued: "Nov 2025",
+      url: "https://www.linkedin.com/learning/certificates/d73384e8da29a98e0fc753adedd5d842e2055da5d243e65178a9b56d73317f50"
     }
   ],
 
   languages: [
     { language: "English", proficiency: "Full Professional Proficiency" },
     { language: "Gujarati", proficiency: "Native or Bilingual Proficiency" },
-    { language: "Hindi", proficiency: "Limited Working Proficiency" }
+    { language: "Hindi", proficiency: "Professional Working Proficiency" }
   ],
 
   workingApproach: ["Requirement Analysis", "Architecture Design", "Development", "Testing", "Deployment", "Monitoring"]

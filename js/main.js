@@ -284,7 +284,7 @@
           highlightsList
         ]);
 
-        return el("div", { class: "project-card" }, [media, body]);
+        return el("div", { class: "project-card" }, [/*media,*/ body]);
       })
     );
 
