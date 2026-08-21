@@ -102,6 +102,23 @@ const resumeData = {
 
   projects: [
     {
+      id: "CMS-Interoperability",
+      name: "CMS Interoperability",
+      tagline: "HealthCare Claims workflow of prior authorization",
+      type: "Professional — Evolent Health",
+      domain: "US Healthcare",
+      confidential: true,
+      // image: "assets/images/projects/utilization-management.jpg",
+      techStack: [".NET Core", "Azure", "MSSQL", "FHIR R4", "HL7", "Git", "Azure Devops"],
+      description:
+        "CMS Interoperability is a part of compliance by FHIR/HL7 for prior auth workflow through EMR systems.",
+      highlights: [
+        "Designed and developed CMS Interoperability APIs compliant with FHIR R4 standards, enabling seamless exchange of patient health data between payers and providers as mandated by CMS regulations.",
+        "Integrated with Azure API Management for secure, scalable API hosting and monitoring",
+        "Collaborated with cross-functional teams including clinical and compliance stakeholders to align technical implementation with regulatory requirements.",
+      ]
+    },
+    {
       id: "utilization-management",
       name: "Utilization Management",
       tagline: "Healthcare prior-authorization & care coordination platform",
